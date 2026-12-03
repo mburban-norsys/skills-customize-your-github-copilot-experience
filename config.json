@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "json-task-tracker",
+      "title": "Persistent Task Tracker with JSON",
+      "description": "Build a command-line task tracker that stores and updates tasks in a JSON file using Python.",
+      "path": "assignments/json-task-tracker",
+      "dueDate": "2026-12-10",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
